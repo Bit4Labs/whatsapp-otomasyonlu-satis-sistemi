@@ -1,1 +1,2 @@
-# WhatsApp Otomasyonlu SatŸ Sistemi 
+\# WhatsApp Otomasyonlu Satış Sistemi
+
